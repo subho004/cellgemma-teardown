@@ -1,0 +1,84 @@
+Yes. **CellGemma can be used for computational cancer research**, particularly to study how cancer cells respond to drugs, genetic perturbations, and changes in their cellular environment.
+
+It is a research model, not a cancer diagnosis tool or a system that independently discovers clinically effective treatments. Its useful role is predicting cellular responses that researchers can investigate experimentally.
+
+Google DeepMind has already demonstrated a cancer-research application: it used CellGemma to screen more than a million virtual perturbations and identify drugs that increased the GPNMB surface antigen in thyroid cancer cells. Some candidates were then validated in laboratory experiments, including improved CAR T-cell activity in two of the three tested cell lines.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://blog.google\&sz=32)
+
+blog.google+1
+
+
+
+## **Research directions you could pursue**
+
+[A tale of the two-faced macrophage and cancer](https://images.openai.com/static-rsc-4/-VM_QaREuWqe0i6cwoCWRFDxbxknbXjIgZkoiAC3tllKzNDoeyMBXve7JZFKJ7hcKL8rDAfk-LmSodaW5Kvj5AxrakSeRMwqqCRVG4p1UAPV73t0afDI1i2KVpmEXBLxjzpJbb7he9puE4nsQl7yBLQl8Hu-MUzaLI03Hbn4xx8?purpose=inline)
+
+**1. Cancer treatment resistance prediction**
+
+Predict how cancer cells adapt after drug exposure and identify genes associated with resistance.
+
+Strong research direction
+
+[Innovativ CAR-T-forskning i Uppsala | Barncancerfonden](https://images.openai.com/static-rsc-4/Oq4523qzsO9OrrIBKU1pY35ZsrBNOZLh7jj7fFZYHYd9iMTXUZrxsColv0hDVhmUDsZiEVMdTb_lt8TrmSvqAdKx7xSo2CQTabACcQ-7Acj1YdM1238LWYGb1LxSdjV8P-gdJxZHthd8-3-4_uO2XplekQSesv_EwcDJp1sur4s?purpose=inline)
+
+**2. Improving immunotherapy response**
+
+Find perturbations that make cancer cells more recognizable to immune cells, potentially improving CAR T-cell targeting.
+
+[Matrigel Dome Assay & Drug Screening for Colorectal Cancer Organoids](https://images.openai.com/static-rsc-4/BgGmo1fV7_BQBs6LD5ww2Ipc2vfLe6qN2SmW6sLfpA6vQk6TPtQluBdEo0xZOVahvnKLKsTVbvLpagU6J0OoVbxd2gR7ErURo7hUHr7MSF-EgymZKb4pVIurWGKLhrP1iaPMrw72rTKULf8zZwXLPhqBetY_Q2pkZZaYVJa5s4Y?purpose=inline)
+
+**3. Drug repurposing**
+
+Screen existing compounds against specific cancer-cell expression signatures and rank candidates for laboratory investigation.
+
+[Single-cell transcriptomic profiling reveals the tumor heterogeneity of small-cell lung cancer | Signal Transduction and Targeted Therapy](https://images.openai.com/static-rsc-4/NlXAOUc-k0KGm4yEEi1LjJgh2xsQqc6a3OGM18AwnJ1DMcrm3uPrF_1MU_YmRmKK5tGIrSFq0xdKmPO1pESb9XUHdAR7ET-nltbHw5JHUm7HKlkTdMqugySYJjTMnEQVSIEfLLxduMFRkWBQwS9nu9D_oNTmtsgs1t7l9sRSnIM?purpose=inline)
+
+**4. Tumour heterogeneity**
+
+Investigate why different cell populations within the same tumour respond differently to the same treatment.
+
+[Putting p53 in Context - PubMed](https://images.openai.com/static-rsc-4/6ojcTdlQII7kDxr3Lzrm_mlNeXklxLdAhFvw8pxEkG5Fo6tXA3sNefWu85rVow3bUiQxaKdISCxxN9DTBtVFeTvqN3RCOm7koxpML6bKYsHSZmoqyXAr99nLfDvdqQerBrxm9LlbXb2eltDIf3hoVWcCei-MttxeKVPE_73ymaE?purpose=inline)
+
+**5. Discovering alternative survival pathways**
+
+Predict which genetic changes allow cancer cells to bypass a blocked pathway.
+
+## **What I would build**
+
+I'd combine directions 1, 3 and 4 into an open-source project:
+
+**Cancer Response Intelligence Platform**
+
+The system would:
+
+1. Load cancer-cell single-cell RNA sequencing data.
+2. Identify distinct cell populations and their gene-expression profiles.
+3. Simulate drug and genetic perturbations using CellGemma.
+4. Predict treatment responses for each cell population.
+5. Identify potential resistance pathways.
+6. Rank candidate interventions and explain the supporting evidence.
+7. Compare predictions against held-out experimental data.
+
+One important limitation: CellGemma's expression decoders are dataset-specific. You cannot simply feed arbitrary patient data into it and assume its predictions are calibrated.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://gemma.ai\&sz=32)
+
+Gemma Docs+1
+
+
+
+## **What you need**
+
+- CellGemma: pretrained perturbation model.
+- Cancer datasets: Tahoe-100M, SciPlex, TCGA, CPTAC and relevant single-cell datasets.
+- Scanpy: single-cell analysis.
+- PyTorch: modelling and evaluation.
+- Pathway databases: biological interpretation.
+- GPU: a cloud GPU is preferable for initial experiments.
+
+Official resources: [Model card](https://gemma.ai/models/cellgemma/model-card/?utm_source=chatgpt.com) · [Model weights](https://huggingface.co/google/cellgemma-e4b?utm_source=chatgpt.com) · [Research paper](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf?utm_source=chatgpt.com).
+
+**One distinction matters:** computational cancer research is feasible without running your own wet lab. But discovering a credible biological result requires careful validation against independent experimental data, and ultimately laboratory experiments.
+
+My recommendation is to focus on **why cancer cells become resistant to treatment and how to reverse that resistance**. It is a focused research problem with meaningful biological questions, rather than just building another interface around CellGemma.
