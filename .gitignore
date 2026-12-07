@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Virtual environments
+.venv
+.env
+
+# Audit data and outputs (large / regenerable)
+data/
+
+# LinkedIn post assets (not part of the repo)
+linkedin/
+scripts/build_linkedin_card.py
+.claude/*.lock
+.claude/settings.local.json
+.import_linter_cache/

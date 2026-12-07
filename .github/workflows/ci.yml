@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1" # weekly: new advisories appear without code changes
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history: the repo-map check diffs against origin/main
+
+      - uses: astral-sh/setup-uv@v10.3.3
+        with:
+          enable-cache: true
+          version: ">=0.13.6" # `uv audit` needs a recent uv
+
+      - name: Install locked dependencies
+        run: uv sync --locked
+
+      - name: Lock file is current
+        run: uv lock --check
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Format
+        run: uv run ruff format --check .
+
+      - name: Types
+        run: uv run mypy --explicit-package-bases .
+
+      - name: Layer contracts
+        run: uv run lint-imports
+
+      - name: Dependency vulnerabilities
+        run: uv audit --locked --preview-features audit-command
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: Repo map is current
+        if: github.event_name == 'pull_request'
+        run: uv run python scripts/check_repo_map.py

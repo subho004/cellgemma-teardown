@@ -1,0 +1,130 @@
+[project]
+name = "fastapi-backend-setup"
+version = "0.1.0"
+description = "Reusable FastAPI backend template"
+readme = "README.md"
+requires-python = "==3.14.*"
+dependencies = [
+    "requests>=2.34.2",
+    "python-dotenv>=1.2.4",
+    "fastapi>=0.162.0",
+    "uvicorn>=0.54.0",
+    "pydantic>=2.14.2",
+    "pydantic-settings>=2.16.2",
+    "SQLAlchemy>=2.1.6",
+    "asyncpg>=0.32.0",
+    "psycopg2-binary>=2.9.13",
+    "boto3>=1.43.122",
+    "python-multipart>=0.0.32",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "pandas>=3.1.2",
+    "matplotlib>=3.11.2",
+    "safetensors>=0.8.0",
+    "huggingface-hub>=2.6.0",
+    "anndata>=0.13.4",
+    "h5py>=3.16.0",
+    "pyarrow>=26.0.1",
+    "rdkit>=2026.9.3",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.3",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.4.1",
+    "httpx>=0.28.1",
+    "pre-commit>=4.7.0",
+    "import-linter>=2.15",
+    "pandas-stubs>=3.1.2.261202",
+]
+
+[tool.uv]
+# Application, not a library: install deps only, don't build/install the project itself.
+package = false
+
+[tool.ruff]
+target-version = "py314"
+line-length = 88
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "W", "I", "N", "UP", "B", "C4", "SIM", "RUF",
+    "ASYNC",  # blocking calls inside async def
+    "S",      # bandit security checks
+    "T20",    # no print()
+    "BLE",    # no blind except
+    "G",      # no f-strings in logging calls
+    "PT",     # pytest style
+    "ANN",    # full type annotations
+    "TID",    # banned imports
+]
+ignore = [
+    "ANN401",  # Any is allowed with a reason; reviewed by hand
+    "E501",    # line length is owned by `ruff format`
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "utils"]
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"fastapi.HTTPException".msg = "Raise an AppError subclass from app.core.exceptions instead."
+"starlette.exceptions.HTTPException".msg = "Raise an AppError subclass from app.core.exceptions instead."
+
+[tool.ruff.lint.per-file-ignores]
+"app/core/exceptions.py" = ["TID251"]  # AppError is the one sanctioned HTTPException subclass
+"tests/**" = ["S101", "ANN"]
+
+[tool.importlinter]
+root_packages = ["app", "utils"]
+include_external_packages = true
+
+# Domain-first layout (see "Layout & layers" in .github/copilot-instructions.md).
+# Layers in parentheses are optional so the contracts pass before they exist.
+[[tool.importlinter.contracts]]
+name = "Layers: api > domains"
+type = "layers"
+layers = [
+    "app.api",
+    "(app.domains)",
+]
+
+# Applies to every domain via the wildcard container: router > service > repository > models.
+[[tool.importlinter.contracts]]
+name = "Layers inside each domain: router > service > repository > models"
+type = "layers"
+layers = [
+    "(router)",
+    "(service)",
+    "(repository)",
+    "(models)",
+]
+containers = ["app.domains.*"]
+
+[[tool.importlinter.contracts]]
+name = "utils is pure: no app imports"
+type = "forbidden"
+source_modules = ["utils"]
+forbidden_modules = ["app"]
+
+[[tool.importlinter.contracts]]
+name = "schemas stay independent of models, repositories and services"
+type = "forbidden"
+source_modules = ["app.domains.*.schemas"]
+forbidden_modules = [
+    "app.domains.*.models",
+    "app.domains.*.repository",
+    "app.domains.*.service",
+]
+
+[[tool.importlinter.contracts]]
+name = "services do not depend on the web framework"
+type = "forbidden"
+source_modules = ["app.domains.*.service"]
+forbidden_modules = ["starlette", "fastapi"]
+allow_indirect_imports = true
+
+# Cross-domain rule (call another domain's service only, never its repository or
+# models) is not machine-checked yet: add a forbidden contract per domain pair
+# once two domains exist.
