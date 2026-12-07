@@ -1,0 +1,114 @@
+{
+  "adamson_10x001": {
+    "dataset": "adamson_10x001",
+    "n_perts_kept": 7,
+    "n_single": 7,
+    "n_combo": 0,
+    "n_perts_dropped_lt_min_cells": 0,
+    "min_cells_kept": 477,
+    "median_cells_kept": 557.0,
+    "control_cells": 1769,
+    "genes_in_output": 18238,
+    "genes_present_in_h5ad": 16463,
+    "genes_detected_in_control": 10890,
+    "tahoe_vocab_overlap_with_present_genes": 16463,
+    "files": {
+      "AdamsonWeissman2016_GSM2406675_10X001.h5ad": {
+        "n_obs": 5768,
+        "n_vars": 35635,
+        "gene_col": "index",
+        "shared_k562": 16463,
+        "integer_counts": true,
+        "x_max_sample": 511.0
+      }
+    }
+  },
+  "adamson": {
+    "dataset": "adamson",
+    "n_perts_kept": 102,
+    "n_single": 102,
+    "n_combo": 0,
+    "n_perts_dropped_lt_min_cells": 2,
+    "min_cells_kept": 33,
+    "median_cells_kept": 603.5,
+    "control_cells": 12430,
+    "genes_in_output": 18238,
+    "genes_present_in_h5ad": 16463,
+    "genes_detected_in_control": 13004,
+    "tahoe_vocab_overlap_with_present_genes": 16463,
+    "files": {
+      "AdamsonWeissman2016_GSM2406675_10X001.h5ad": {
+        "n_obs": 5768,
+        "n_vars": 35635,
+        "gene_col": "index",
+        "shared_k562": 16463,
+        "integer_counts": true,
+        "x_max_sample": 511.0
+      },
+      "AdamsonWeissman2016_GSM2406677_10X005.h5ad": {
+        "n_obs": 15006,
+        "n_vars": 32738,
+        "gene_col": "index",
+        "shared_k562": 16453,
+        "integer_counts": true,
+        "x_max_sample": 315.0
+      },
+      "AdamsonWeissman2016_GSM2406681_10X010.h5ad": {
+        "n_obs": 65337,
+        "n_vars": 32738,
+        "gene_col": "index",
+        "shared_k562": 16453,
+        "integer_counts": true,
+        "x_max_sample": 197.0
+      }
+    }
+  },
+  "norman": {
+    "dataset": "norman",
+    "n_perts_kept": 236,
+    "n_single": 105,
+    "n_combo": 131,
+    "n_perts_dropped_lt_min_cells": 0,
+    "min_cells_kept": 54,
+    "median_cells_kept": 352.5,
+    "control_cells": 11855,
+    "genes_in_output": 18238,
+    "genes_present_in_h5ad": 17116,
+    "genes_detected_in_control": 13415,
+    "tahoe_vocab_overlap_with_present_genes": 17116,
+    "files": {
+      "NormanWeissman2019_filtered.h5ad": {
+        "n_obs": 111445,
+        "n_vars": 33694,
+        "gene_col": "index",
+        "shared_k562": 17116,
+        "integer_counts": true,
+        "x_max_sample": 586.0
+      }
+    }
+  },
+  "replogle_k562_essential": {
+    "dataset": "replogle_k562_essential",
+    "n_perts_kept": 2021,
+    "n_single": 2021,
+    "n_combo": 0,
+    "n_perts_dropped_lt_min_cells": 36,
+    "min_cells_kept": 20,
+    "median_cells_kept": 123.0,
+    "control_cells": 10691,
+    "genes_in_output": 18238,
+    "genes_present_in_h5ad": 7629,
+    "genes_detected_in_control": 7629,
+    "tahoe_vocab_overlap_with_present_genes": 7629,
+    "files": {
+      "ReplogleWeissman2022_K562_essential.h5ad": {
+        "n_obs": 310385,
+        "n_vars": 8563,
+        "gene_col": "index",
+        "shared_k562": 7629,
+        "integer_counts": true,
+        "x_max_sample": 389.0
+      }
+    }
+  }
+}
