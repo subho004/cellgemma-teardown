@@ -1,0 +1,15 @@
+{
+ "n_lines":16,
+ "R1_bsig_spearman_gt0_frac":1.0,
+ "R2_bsig_beats_bmoa_frac":1.0,
+ "R3_top10_ratio_vs_random":10.6894252238,
+ "R4_ref_minus_bsig_spearman":-0.5396080685,
+ "bsig_minus_potency_spearman":0.5098390929,
+ "mean_spearman":{
+  "B-moa":-0.0704,
+  "B-sig":0.8733,
+  "potency_only":0.3634,
+  "random":-0.0023,
+  "ref_conc":0.3337
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "n_lines":16,
+ "L1_struct_spearman_gt0_frac":1.0,
+ "L2_struct_top10_ratio_vs_random":1.7945901619,
+ "L3_struct_beats_moa_frac":0.8125,
+ "L4_best_nonlm_mean_spearman":0.118581772,
+ "mean_spearman":{
+  "moa_mean":0.052,
+  "random":0.0,
+  "struct_knn":0.1186,
+  "target_mean":0.024
+ }
+}
