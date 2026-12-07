@@ -1,0 +1,9 @@
+{
+ "census_collections_inspected": 410,
+ "census_datasets_inspected": 2302,
+ "hca_projects_inspected": 532,
+ "sbc_human_samples": {
+  "scBaseCount 2025-02-25": 16077,
+  "scBaseCount 2026-01-12": 35263
+ }
+}

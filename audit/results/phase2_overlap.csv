@@ -1,0 +1,69 @@
+dataset_key,dataset,corpus,match_type,evidence_url,test_strength,notes
+tahoe100m,Tahoe-100M,CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+tahoe100m,Tahoe-100M,Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+tahoe100m,Tahoe-100M,scBaseCount 2025-02-25,none,,title-only,no SRX accession to test
+tahoe100m,Tahoe-100M,scBaseCount 2026-01-12,none,,title-only,no SRX accession to test
+emeraldbay,Tahoe EmeraldBay,CELLxGENE Discover,none,,title-only,0 matching collections of 410 inspected
+emeraldbay,Tahoe EmeraldBay,Human Cell Atlas,none,,title-only,0 matching projects of 532 inspected
+emeraldbay,Tahoe EmeraldBay,scBaseCount 2025-02-25,none,,title-only,no SRX accession to test
+emeraldbay,Tahoe EmeraldBay,scBaseCount 2026-01-12,none,,title-only,no SRX accession to test
+sciplex3,sci-Plex 3 (GSM4150378),CELLxGENE Discover,exact,https://cellxgene.cziscience.com/collections/00109df5-7810-4542-8db5-2288c46e0424 (Massively multiplex chemical transcriptomics at single-cell ; DOI 10.1126/science.aax6234),identifier,1 matching collections of 410 inspected
+sciplex3,sci-Plex 3 (GSM4150378),Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+sciplex3,sci-Plex 3 (GSM4150378),scBaseCount 2025-02-25,none,,identifier,0 of 4 linked SRX present
+sciplex3,sci-Plex 3 (GSM4150378),scBaseCount 2026-01-12,none,,identifier,0 of 4 linked SRX present
+replogle,"Replogle 2022 (K562 GWPS/essential, RPE1)",CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+replogle,"Replogle 2022 (K562 GWPS/essential, RPE1)",Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+replogle,"Replogle 2022 (K562 GWPS/essential, RPE1)",scBaseCount 2025-02-25,none,,identifier,0 of 7883 linked SRX present
+replogle,"Replogle 2022 (K562 GWPS/essential, RPE1)",scBaseCount 2026-01-12,exact,6237/7883 SRX of the study present in sample_metadata.parquet,identifier,6237 of 7883 SRX
+nadig,"Nadig 2025 (HepG2, Jurkat; K562/RPE1 reused)",CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+nadig,"Nadig 2025 (HepG2, Jurkat; K562/RPE1 reused)",Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+nadig,"Nadig 2025 (HepG2, Jurkat; K562/RPE1 reused)",scBaseCount 2025-02-25,none,,identifier,0 of 2240 linked SRX present
+nadig,"Nadig 2025 (HepG2, Jurkat; K562/RPE1 reused)",scBaseCount 2026-01-12,exact,2063/2240 SRX of the study present in sample_metadata.parquet,identifier,2063 of 2240 SRX
+norman,Norman 2019,CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+norman,Norman 2019,Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+norman,Norman 2019,scBaseCount 2025-02-25,none,,identifier,0 of 16 linked SRX present
+norman,Norman 2019,scBaseCount 2026-01-12,none,,identifier,0 of 16 linked SRX present
+vcc,"Virtual Cell Challenge (Arc, H1 hESC)",CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+vcc,"Virtual Cell Challenge (Arc, H1 hESC)",Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+vcc,"Virtual Cell Challenge (Arc, H1 hESC)",scBaseCount 2025-02-25,none,,title-only,no SRX accession to test
+vcc,"Virtual Cell Challenge (Arc, H1 hESC)",scBaseCount 2026-01-12,none,,title-only,no SRX accession to test
+parse10m,Parse 10M PBMC cytokine,CELLxGENE Discover,none,,title-only,0 matching collections of 410 inspected
+parse10m,Parse 10M PBMC cytokine,Human Cell Atlas,none,,title-only,0 matching projects of 532 inspected
+parse10m,Parse 10M PBMC cytokine,scBaseCount 2025-02-25,none,,title-only,no SRX accession to test
+parse10m,Parse 10M PBMC cytokine,scBaseCount 2026-01-12,none,,title-only,no SRX accession to test
+dong,Dong PBMC cytokine,CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+dong,Dong PBMC cytokine,Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+dong,Dong PBMC cytokine,scBaseCount 2025-02-25,none,,title-only,no SRX accession to test
+dong,Dong PBMC cytokine,scBaseCount 2026-01-12,none,,title-only,no SRX accession to test
+tisch2,TISCH2 clinical cohorts,CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+tisch2,TISCH2 clinical cohorts,Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+tisch2,TISCH2 clinical cohorts,scBaseCount 2025-02-25,none,,title-only,no SRX accession to test
+tisch2,TISCH2 clinical cohorts,scBaseCount 2026-01-12,none,,title-only,no SRX accession to test
+l1000,"LINCS L1000 (GSE92742, GSE70138)",CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+l1000,"LINCS L1000 (GSE92742, GSE70138)",Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+l1000,"LINCS L1000 (GSE92742, GSE70138)",scBaseCount 2025-02-25,none,,title-only,no SRX accession to test
+l1000,"LINCS L1000 (GSE92742, GSE70138)",scBaseCount 2026-01-12,none,,title-only,no SRX accession to test
+replogle_rpe1,Replogle 2022 RPE1 only (subset of the row above),CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+replogle_rpe1,Replogle 2022 RPE1 only (subset of the row above),Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+replogle_rpe1,Replogle 2022 RPE1 only (subset of the row above),scBaseCount 2025-02-25,none,,identifier,0 of 1848 linked SRX present
+replogle_rpe1,Replogle 2022 RPE1 only (subset of the row above),scBaseCount 2026-01-12,exact,1698/1848 SRX of the study present in sample_metadata.parquet,identifier,1698 of 1848 SRX
+adamson,"Adamson 2016 (K562 CRISPRi, UPR)",CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+adamson,"Adamson 2016 (K562 CRISPRi, UPR)",Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+adamson,"Adamson 2016 (K562 CRISPRi, UPR)",scBaseCount 2025-02-25,none,,identifier,0 of 17 linked SRX present
+adamson,"Adamson 2016 (K562 CRISPRi, UPR)",scBaseCount 2026-01-12,none,,identifier,0 of 17 linked SRX present
+dixit,"Dixit 2016 (Perturb-seq, BMDC/K562)",CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+dixit,"Dixit 2016 (Perturb-seq, BMDC/K562)",Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+dixit,"Dixit 2016 (Perturb-seq, BMDC/K562)",scBaseCount 2025-02-25,none,,identifier,0 of 6 linked SRX present
+dixit,"Dixit 2016 (Perturb-seq, BMDC/K562)",scBaseCount 2026-01-12,none,,identifier,0 of 6 linked SRX present
+frangieh,Frangieh 2021 Perturb-CITE-seq (SCP1064),CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+frangieh,Frangieh 2021 Perturb-CITE-seq (SCP1064),Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+frangieh,Frangieh 2021 Perturb-CITE-seq (SCP1064),scBaseCount 2025-02-25,none,,title-only,no SRX accession to test
+frangieh,Frangieh 2021 Perturb-CITE-seq (SCP1064),scBaseCount 2026-01-12,none,,title-only,no SRX accession to test
+papalexi,Papalexi 2021 ECCITE-seq,CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+papalexi,Papalexi 2021 ECCITE-seq,Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+papalexi,Papalexi 2021 ECCITE-seq,scBaseCount 2025-02-25,none,,identifier,0 of 14 linked SRX present
+papalexi,Papalexi 2021 ECCITE-seq,scBaseCount 2026-01-12,exact,8/14 SRX of the study present in sample_metadata.parquet,identifier,8 of 14 SRX
+shifrut,Shifrut 2018 primary T cell CRISPR,CELLxGENE Discover,none,,identifier,0 matching collections of 410 inspected
+shifrut,Shifrut 2018 primary T cell CRISPR,Human Cell Atlas,none,,identifier,0 matching projects of 532 inspected
+shifrut,Shifrut 2018 primary T cell CRISPR,scBaseCount 2025-02-25,none,,identifier,0 of 8 linked SRX present
+shifrut,Shifrut 2018 primary T cell CRISPR,scBaseCount 2026-01-12,none,,identifier,0 of 8 linked SRX present

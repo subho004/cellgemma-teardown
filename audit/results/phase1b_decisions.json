@@ -1,0 +1,23 @@
+{
+ "O1_perts_better_than_meanshift_n100": 7,
+ "O1b_perts_better_than_meanshift_n1000": 7,
+ "O2_clamp_minus_readme_by_n": {
+  "25": 0.046,
+  "50": 0.037,
+  "100": 0.034,
+  "200": 0.075,
+  "300": 0.11,
+  "500": 0.164,
+  "750": 0.181,
+  "1000": 0.193
+ },
+ "O2_min_diff_any_n": 0.034247491027426906,
+ "O2_perts_clamp_better_n1000": 7,
+ "O3_readme_minus_shuffled_resid_n1000": 0.3690141597981019,
+ "O4_perts_diag_gt_offdiag_row": 7,
+ "O4_diag_mean": 0.39020129674681964,
+ "O4_offdiag_mean": 0.2515380121860871,
+ "O4_perts_diag_gt_offdiag_col": 7,
+ "ceiling_halves_mean": 0.4530876735675139,
+ "ceiling_spearman_brown": 0.6236205589097407
+}
